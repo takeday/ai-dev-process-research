@@ -52,6 +52,7 @@
 | [`参考資料/2026-10-30-Claude-Codexに加える3つ目の生成AI候補.md`](参考資料/2026-10-30-Claude-Codexに加える3つ目の生成AI候補.md) | Claude・Codex に加える3つ目の生成AI候補の比較（定額 $100〜125/月、FrontierCode 2.0 の性能、VS Code 拡張・CLI の対応）。推奨は Google AI Ultra 5x | なし（Web 検索のみ） |
 | [`参考資料/2026-10-30-Gemini-Grokをメインで使う開発者の声.md`](参考資料/2026-10-30-Gemini-Grokをメインで使う開発者の声.md) | Gemini（Antigravity）・Grok（Grok Build）をメインで使う開発者の声（2026-09-29〜10-29、75件）。Gemini 4 Argon・Carbon への反応、Antigravity の枠問題、Grok Build の評価 | [`logs/gemini-antigravity-or-grok-build-as-main-coding-agent-raw-gemini-grok-main.md`](logs/gemini-antigravity-or-grok-build-as-main-coding-agent-raw-gemini-grok-main.md) |
 | [`参考資料/2026-10-30-法人契約で足す定額おかわり候補.md`](参考資料/2026-10-30-法人契約で足す定額おかわり候補.md) | 法人契約で Claude・Codex の Premium（$125）に足す「定額のおかわり」候補。席料金に対する量で比較（Copilot・Gemini Enterprise は得にならない）。結論は Cursor Teams Super（$100、Grok・Composer の枠）を1か月試す。SuperGrok の販売終了も記載 | なし（Web 検索のみ） |
+| [`参考資料/2026-11-04-Grok追加活用計画.md`](参考資料/2026-11-04-Grok追加活用計画.md) | Claude・Codex に Grok を足す場合の活用計画。役割は X 上の情報収集と安価な大量試行。枠を余らせない運用、段階導入、Super 開始（推奨）と Ultra 開始の比較 | なし（Web 検索と last30days、生データは未保存） |
 
 ---
 
